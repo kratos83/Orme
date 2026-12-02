@@ -173,11 +173,11 @@ GameScaffold {
                         color: Theme.boardLine
                     }
 
-                    Text {   // oggetto messo qui
+                    AppIcon {   // oggetto messo qui
                         anchors.centerIn: parent
                         visible: index < scaffold.placed.length
-                        text: index < scaffold.placed.length ? scaffold.placed[index] : ""
-                        font.pixelSize: 96
+                        name: index < scaffold.placed.length ? scaffold.placed[index] : ""
+                        size: 110
 
                         SequentialAnimation on scale {
                             running: index < scaffold.placed.length

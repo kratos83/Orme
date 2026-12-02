@@ -171,11 +171,11 @@ GameScaffold {
                         color: Theme.boardLine
                     }
 
-                    Text {   // figura messa qui
+                    AppIcon {   // figura messa qui
                         anchors.centerIn: parent
                         visible: index < scaffold.placed.length
-                        text: index < scaffold.placed.length ? scaffold.placed[index] : ""
-                        font.pixelSize: 90
+                        name: index < scaffold.placed.length ? scaffold.placed[index] : ""
+                        size: 104
 
                         SequentialAnimation on scale {
                             running: index < scaffold.placed.length
